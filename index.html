@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VIVASEN - Recycler, c'est gagner ! Déposez vos déchets, scannez le QR code et recevez des récompenses instantanées pour une ville plus propre.">
+    <meta property="og:title" content="VIVASEN - Recycler, c'est gagner !">
+    <meta property="og:description" content="Déposez. Scannez. Gagnez des récompenses instantanées pour une ville plus propre et des emplois verts.">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630">
+    <title>VIVASEN - Recycler, c'est gagner !</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header avec navigation -->
+    <header>
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="./logo-VIVASEN.svg" alt="Logo VIVASEN">
+            </a>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#how-it-works">Comment ça marche</a></li>
+                    <li><a href="#rewards">Points & Récompenses</a></li>
+                    <li><a href="#impact">Impact</a></li>
+                    <li><a href="#partners">Partenaires</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>VIVASEN — Recycler, c'est gagner !</h1>
+            <p class="hero-subtitle">Déposez. Scannez. Gagnez des récompenses instantanées — pour une ville plus propre et des emplois verts.</p>
+            <a href="#how-it-works" class="cta-button">Découvrir</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>À propos de VIVASEN</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p style="color: #2ecc71; width: 700px;"><strong>VIVASEN est une initiative citoyenne qui transforme le geste de recyclage en opportunité de gains pour tous. Notre mission est triple : nettoyer nos villes, créer des emplois verts locaux et sensibiliser la population aux enjeux environnementaux.</strong></p>
+                    <p>Notre vision est de construire un écosystème durable où chaque citoyen est récompensé pour sa contribution à la préservation de l'environnement.</p>
+                </div>
+                <div class="about-image">
+                    <img src="./recyclageim.jpg" alt="Illustration recyclage">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2>Comment ça marche</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-trash-alt"></i>
+                    </div>
+                    <h3>1. Déposer les déchets</h3>
+                    <p>Apportez vos déchets recyclables (plastique, verre, métal) à l'une de nos bornes intélligentes.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                    <h3>2. Scanner le QR code</h3>
+                    <p>Scannez le code QR présent sur le point de collecte avec notre application mobile.</p>
+                    <a href="#qr-modal" class="simulate-link">Scanner QR (simulé)</a>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>3. Recevoir la récompense</h3>
+                    <p>Grace à l'IA le système scane, pèse et détecte automatiquement le type de déchet,<br> et vous recevez instantanément votre récompense sur votre compte VIVASEN !</p>
+                </div>
+            </div>
+            <div class="process-image">
+                <img src="/shéma.png" alt="Schéma processus VIVASEN">
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal pour simulation QR code -->
+    <div id="qr-modal" class="modal">
+        <div class="modal-content">
+            <a href="#" class="close">&times;</a>
+            <h3>QR Code scanné avec succès !</h3>
+            <div class="modal-info">
+                <p><strong>Utilisateur reconnu :</strong> Fallou NDIAYE</p>
+                <p><strong>Point de collecte :</strong> SANDAGA</p>
+                <p><strong>Récompense :</strong> 500 points</p>
+            </div>
+            <a href="#" class="close-modal">Fermer</a>
+        </div>
+    </div>
+
+    <!-- Rewards Section -->
+    <section id="rewards" class="rewards">
+        <div class="container">
+            <h2>Points de collecte & Récompenses</h2>
+            <div class="rewards-content">
+                <div class="waste-types">
+                    <h3>Types de déchets acceptés</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Plastique (bouteilles, emballages)</li>
+                        <li><i class="fas fa-check-circle"></i> Verre (bouteilles, pots)</li>
+                        <li><i class="fas fa-check-circle"></i> Métal (canettes, conserves)</li>
+                    </ul>
+                    <h3>Exemples de récompenses</h3>
+                    <ul>
+                        <li><i class="fas fa-gift"></i> Crédit téléphonique</li>
+                        <li><i class="fas fa-gift"></i> Réductions en magasin</li>
+                        <li><i class="fas fa-gift"></i> Points échangeables en argent (wave ou orange money)</li>
+                        <li><i class="fas fa-gift"></i> Cartes-cadeaux</li>
+                    </ul>
+                </div>
+                <div class="collection-map">
+                    <h3>Points de collecte</h3>
+                    <img src="./smartBirne.png" alt="Borne intelligente VIVASEN">
+                    <p>Plus de 50 points de collecte disponibles dans toute la ville.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="impact">
+        <div class="container">
+            <h2>Notre impact</h2>
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-number">5000</div>
+                    <div class="stat-label">kg de déchets collectés</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">120</div>
+                    <div class="stat-label">emplois  dircets créés</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">15</div>
+                    <div class="stat-label">partenaires locaux</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2500</div>
+                    <div class="stat-label">utilisateurs actifs</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section id="partners" class="partners">
+        <div class="container">
+            <h2>Nos partenaires</h2>
+            <div class="partners-logos">
+                <img src="https://www.geosenegal.gouv.sn/local/cache-vignettes/L92xH40/senegal-numerique-a6664.png?1741032593" alt="Partenaire 1">
+                <img src="https://www.geosenegal.gouv.sn/local/cache-vignettes/L104xH40/logo-cse-5b938.png?1741032593" alt="Partenaire 2">
+                <img src="https://via.placeholder.com/150x80?text=Partenaire+3" alt="Partenaire 3">
+                <img src="https://via.placeholder.com/150x80?text=Partenaire+4" alt="Partenaire 4">
+                <img src="https://via.placeholder.com/150x80?text=Partenaire+5" alt="Partenaire 5">
+                <img src="https://via.placeholder.com/150x80?text=Partenaire+6" alt="Partenaire 6">
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Rejoignez notre initiative</h2>
+            <p>Devenez acteur du changement dans votre ville</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="cta-button secondary">Devenir partenaire</a>
+                <a href="#contact" class="cta-button secondary">Signaler un point de collecte</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contactez-nous</h2>
+            <div class="contact-content">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Envoyer le message</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Coordonnées</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 23 Avenue du pdt Lamine GUEYE dakar plateau</p>
+                    <p><i class="fas fa-phone"></i> +221776216499</p>
+                    <p><i class="fas fa-envelope"></i> contact@vivasen.sn</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="/logo-VIVASEN.svg" alt="Logo VIVASEN">
+                    <p>Recycler, c'est gagner !</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Liens utiles</h4>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Inscrivez-vous pour recevoir nos actualités</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email" required>
+                        <button type="submit">S'inscrire</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 VIVASEN. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
